@@ -1,0 +1,103 @@
+
+
+
+ body {
+    background-image: url('/images/sky1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+ }
+#form1{
+background-color:#d991c4;;
+width: 100vw;
+height:50px;
+padding: 20px;
+margin: 5px;
+border-radius: 10px;
+}
+#form1 input{
+    width: 150px;
+    height: 40px;
+    border: 0;
+    border-radius: 10px;
+    background-color:#f5f5dc; 
+    font-weight: 700;
+
+}
+#form1 button{
+ 
+    color: #d991c4;
+    font-size: 17px;
+    background-color:#f5f5dc;  
+    font-weight: 700;
+
+    width: 200px;
+    height: 45px;
+
+    border-radius: 10px;
+    border: 0 ;
+}
+h2 {
+    background-color: #f5f5dc;
+    color: #d991c4;
+    font-size:25px;
+    width: 100vw;
+    height: 40px;
+    border-radius: 5px;
+    padding-top: 12px;
+}
+
+#location{
+    background-color: #f5f5dc;
+    color: #d991c4;
+ font-size: 40px;
+ font-weight: 700;
+ font-family: initial;
+ border-radius: 5px;
+ padding-left: 10px;
+
+}
+#forecast{
+    background-color: #f5f5dc;
+    color: #d991c4;
+ font-size: 40px;
+ font-weight: 700;
+ font-family: initial;
+ border-radius: 5px;
+ padding-left: 10px;
+
+
+}
+#error {
+    background-color: #f5f5dc;
+    color: #d991c4;
+ font-size: 40px;
+ font-weight: 700;
+ font-family: initial;
+ border-radius: 5px;
+ padding-left: 10px;
+
+
+}
+#latitude{
+    background-color: #f5f5dc;
+    color: #d991c4;
+ font-size: 40px;
+ font-weight: 700;
+ font-family: initial;
+ border-radius: 5px;
+ padding-left: 10px;
+
+
+}
+#longitude{
+
+    background-color: #f5f5dc;
+    color: #d991c4;
+ font-size: 40px;
+ font-weight: 700;
+ font-family: initial;
+ border-radius: 5px;
+ padding-left: 10px;
+}
